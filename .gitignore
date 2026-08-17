@@ -134,32 +134,32 @@ dist
 *
 !.gitignore
 
-!1_CH2_Basic/
-!1_CH2_Basic/**
+!01_CH2_Basic/
+!01_CH2_Basic/**
 
-!2_CH3_Basic/
-!2_CH3_Basic/**
+!02_CH3_Basic/
+!02_CH3_Basic/**
 
-!3_CH4_Req_Res/
-!3_CH4_Req_Res/**
+!03_CH4_Req_Res/
+!03_CH4_Req_Res/**
 
-!4_CH5_Parsing_Req/
-!4_CH5_Parsing_Req/**
+!04_CH5_Parsing_Req/
+!04_CH5_Parsing_Req/**
 
-!5_CH6_Event_Loop/
-!5_CH6_Event_Loop/**
+!05_CH6_Event_Loop/
+!05_CH6_Event_Loop/**
 
-!6_CH7_NPM/
-!6_CH7_NPM/**
+!06_CH7_NPM/
+!06_CH7_NPM/**
 
-!7_CH8_ErrorsAndDebugging/
-!7_CH8_ErrorsAndDebugging/**
+!07_CH8_ErrorsAndDebugging/
+!07_CH8_ErrorsAndDebugging/**
 
-!8_CH9_Basic/
-!8_CH9_Basic/**
+!08_CH9_Basic/
+!08_CH9_Basic/**
 
-!9_CH9_ExpressIntro/
-!9_CH9_ExpressIntro/**
+!09_CH9_ExpressIntro/
+!09_CH9_ExpressIntro/**
 
 !10_CH10_airbnb/
 !10_CH10_airbnb/**
